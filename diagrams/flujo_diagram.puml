@@ -1,0 +1,25 @@
+@startuml
+start
+
+:Usuario entra a la aplicación;
+
+if (Elige Movie o Serie?) then (Movie)
+    :Mostrar listado de movies;
+    if (Acción?) then
+        - Crear
+        - Editar
+        - Eliminar
+        - Ver Detalle
+    endif
+elseif (Serie)
+    :Mostrar listado de series;
+    if (Acción?) then
+        - Crear
+        - Editar
+        - Eliminar
+        - Ver Detalle
+    endif
+endif
+
+stop
+@enduml

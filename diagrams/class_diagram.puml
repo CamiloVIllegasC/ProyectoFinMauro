@@ -1,0 +1,28 @@
+@startuml
+
+class Movie {
+    - title : string
+    - director : string
+    - year : int
+    - genre : string
+    - duration : string
+    - classification : string
+    - synopsis : string
+    - cast : string
+    - rating : float
+    - status : string
+}
+
+class Serie {
+    - title : string
+    - director : string
+    - year : int
+    - genre : string
+    - seasons : int
+    - synopsis : string
+    - cast : string
+    - rating : float
+    - status : string
+}
+
+@enduml
